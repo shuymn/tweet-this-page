@@ -50,6 +50,7 @@
       "matchUpdateTypes": [
         "digest",
         "pin",
+        "pinDigest",
         "minor",
         "patch"
       ],
