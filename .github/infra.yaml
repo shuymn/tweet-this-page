@@ -6,6 +6,7 @@ metadata:
 reconcile:
   labels: authoritative
   rulesets: authoritative
+  branch_protection: authoritative
 spec:
   description: The browser extension that allows to tweet the current page.
   visibility: public
@@ -73,6 +74,7 @@ spec:
     vulnerability_alerts: true
     automated_security_fixes: true
     private_vulnerability_reporting: false
+  branch_protection: []
   rulesets:
     - name: pull-request-gate
       target: branch
