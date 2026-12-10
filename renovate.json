@@ -42,6 +42,30 @@
         "patch"
       ],
       "automerge": true
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "digest",
+        "pin",
+        "pinDigest",
+        "minor",
+        "patch"
+      ],
+      "automerge": true
+    },
+    {
+      "description": "daisyui 5 requires tailwindcss 4, so both majors must be migrated together by hand",
+      "matchPackageNames": [
+        "tailwindcss",
+        "daisyui"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
     }
   ],
   "postUpdateOptions": [
