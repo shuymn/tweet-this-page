@@ -31,8 +31,8 @@ importers:
         specifier: 0.1.1
         version: 0.1.1
       '@wxt-dev/module-vue':
-        specifier: 1.0.2
-        version: 1.0.2(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
+        specifier: 1.0.3
+        version: 1.0.3(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
       autoprefixer:
         specifier: 10.4.21
         version: 10.4.21(postcss@8.5.23)
@@ -342,6 +342,9 @@ packages:
     resolution: {integrity: sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==}
     engines: {node: '>=14'}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@rollup/pluginutils@5.1.4':
     resolution: {integrity: sha512-USm05zrsFxYLPdWWq+K3STlWiT/3ELn3RcV5hJMghpeAIhxfsUIg6mt12CBJBInWMV4VneoV7SfGv8xIwo2qNQ==}
     engines: {node: '>=14.0.0'}
@@ -468,12 +471,12 @@ packages:
   '@types/node@22.13.8':
     resolution: {integrity: sha512-G3EfaZS+iOGYWLLRCEAXdWK9my08oHNZ+FHluRiggIYJPOXzhOiDgpVCUHaUvyIC5/fj7C/p637jdzC666AOKQ==}
 
-  '@vitejs/plugin-vue@5.2.1':
-    resolution: {integrity: sha512-cxh314tzaWwOLqVes2gnnCtvBDcM1UMdn+iFR+UjAn411dPT3tOmqrJjbMd7koZpMAmBM/GqeV4n9ge7JSiJJQ==}
-    engines: {node: ^18.0.0 || >=20.0.0}
+  '@vitejs/plugin-vue@6.1.1':
+    resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: ^5.0.0 || ^6.0.0
-      vue: ^3.2.25
+      vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@volar/language-core@2.4.15':
     resolution: {integrity: sha512-3VHw+QZU0ZG9IuQmzT68IyN4hZNd9GchGPhbD9+pa8CVv7rnoOZwo7T8weIbrRmihqy3ATpdfXFnqRrfPVK6CA==}
@@ -550,8 +553,8 @@ packages:
       wxt:
         optional: true
 
-  '@wxt-dev/module-vue@1.0.2':
-    resolution: {integrity: sha512-eRRpPgrakgQSfzR8AnmT3+Dd/ltgghOzgfy1MrHl0zZ2Pc2rcuwcoeFt9rrpjH3KuvZfYD2JIAg3gY9OlTPkmQ==}
+  '@wxt-dev/module-vue@1.0.3':
+    resolution: {integrity: sha512-xUNygcj4w0b1MzQGOQIp5V2ZwFE4y+5AwKPi/IPKyo2aNeFVJTfItIxzWI5vTj7031WCLzHgQrrBRS5C63D5iw==}
     peerDependencies:
       wxt: '>=0.19.16'
 
@@ -1646,6 +1649,8 @@ snapshots:
   '@pkgjs/parseargs@0.11.0':
     optional: true
 
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@rollup/pluginutils@5.1.4(rollup@4.34.9)':
     dependencies:
       '@types/estree': 1.0.6
@@ -1733,8 +1738,9 @@ snapshots:
       undici-types: 6.20.0
     optional: true
 
-  '@vitejs/plugin-vue@5.2.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))':
     dependencies:
+      '@rolldown/pluginutils': 1.1.2
       vite: 6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)
       vue: 3.5.17(typescript@5.8.3)
 
@@ -1852,9 +1858,9 @@ snapshots:
     optionalDependencies:
       wxt: 0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
 
-  '@wxt-dev/module-vue@1.0.2(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))':
+  '@wxt-dev/module-vue@1.0.3(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))':
     dependencies:
-      '@vitejs/plugin-vue': 5.2.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))
+      '@vitejs/plugin-vue': 6.1.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.17(typescript@5.8.3))
       wxt: 0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
     transitivePeerDependencies:
       - vite
