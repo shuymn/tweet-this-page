@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@webext-core/messaging':
         specifier: ^2.0.2
-        version: 2.2.0
+        version: 2.3.0
       '@wxt-dev/i18n':
         specifier: ^0.2.2
         version: 0.2.9(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
@@ -537,8 +537,8 @@ packages:
   '@webext-core/match-patterns@2.0.1':
     resolution: {integrity: sha512-DOOy3t2zh66zjwF0Vuz2M5VI/LajDXT4wBGLhS4XisXQeGaF9rZh32dj3sp3bHYFNIBOX3f/19INz0k1zhKrFQ==}
 
-  '@webext-core/messaging@2.2.0':
-    resolution: {integrity: sha512-CRKFSH8ZAp55QpzfseOO/RlW6fAVSGWYNJK1j23khB855Ba9wHu8PB3uuqMVZtfEAwAmsw/2U8HIkony5adFBQ==}
+  '@webext-core/messaging@2.3.0':
+    resolution: {integrity: sha512-gChSVKdRs7JEq5hFH0jVROSvTq+sKq9afXTA/gBswep3RWNLhXyDsXFlvPMkYbmML1XZ8QKKC9ou2MlCKRZwSQ==}
 
   '@wxt-dev/browser@0.3.10':
     resolution: {integrity: sha512-/FAqC1IlelJ7O4hLp0rMh+Kvv68y+7Zya3VckWdAGV2f2N4p+uPWlQW4Gmi4T6JYV5Ue/Yz6tE00zWqXuf7MSQ==}
@@ -1837,7 +1837,7 @@ snapshots:
 
   '@webext-core/match-patterns@2.0.1': {}
 
-  '@webext-core/messaging@2.2.0':
+  '@webext-core/messaging@2.3.0':
     dependencies:
       serialize-error: 11.0.3
       uid: 2.0.2
