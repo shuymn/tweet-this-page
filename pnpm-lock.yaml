@@ -15,8 +15,8 @@ importers:
         specifier: ^0.2.2
         version: 0.2.9(wxt@0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
       lucide-vue-next:
-        specifier: ^0.523.0
-        version: 0.523.0(vue@3.5.47(typescript@5.9.3))
+        specifier: ^0.577.0
+        version: 0.577.0(vue@3.5.47(typescript@5.9.3))
       pinia:
         specifier: ^2.2.4
         version: 2.3.1(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
@@ -981,8 +981,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lucide-vue-next@0.523.0:
-    resolution: {integrity: sha512-PLbjArdcFgUcJLtszpCzGyaGm4AUfZ/SzDKfPjhkoEpG6j5k6fS3AGbMEbwt/xGJdD9DuSEgypNT/eqSPLfHfw==}
+  lucide-vue-next@0.577.0:
+    resolution: {integrity: sha512-py05bAfv9SHVJqscbiOnjcnLlEmOffA58a+7XhZuFxrs6txe1E8VoR1ngWGTYO+9aVKABAz8l3ee3PqiQN9QPA==}
     deprecated: Package deprecated. Please use @lucide/vue instead.
     peerDependencies:
       vue: '>=3.0.1'
@@ -2261,7 +2261,7 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lucide-vue-next@0.523.0(vue@3.5.47(typescript@5.9.3)):
+  lucide-vue-next@0.577.0(vue@3.5.47(typescript@5.9.3)):
     dependencies:
       vue: 3.5.47(typescript@5.9.3)
 
