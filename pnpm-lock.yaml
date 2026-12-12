@@ -13,16 +13,16 @@ importers:
         version: 2.2.0
       '@wxt-dev/i18n':
         specifier: ^0.2.2
-        version: 0.2.9(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
+        version: 0.2.9(wxt@0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
       lucide-vue-next:
         specifier: ^0.523.0
-        version: 0.523.0(vue@3.5.47(typescript@5.8.3))
+        version: 0.523.0(vue@3.5.47(typescript@5.9.3))
       pinia:
         specifier: ^2.2.4
-        version: 2.3.1(typescript@5.8.3)(vue@3.5.47(typescript@5.8.3))
+        version: 2.3.1(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
       vue:
         specifier: ^3.5.12
-        version: 3.5.47(typescript@5.8.3)
+        version: 3.5.47(typescript@5.9.3)
     devDependencies:
       '@biomejs/biome':
         specifier: 1.9.4
@@ -32,7 +32,7 @@ importers:
         version: 0.3.10
       '@wxt-dev/module-vue':
         specifier: 1.0.3
-        version: 1.0.3(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.8.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
+        version: 1.0.3(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.9.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))
       autoprefixer:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -46,17 +46,17 @@ importers:
         specifier: 3.4.19
         version: 3.4.19
       typescript:
-        specifier: 5.8.3
-        version: 5.8.3
+        specifier: 5.9.3
+        version: 5.9.3
       vite:
         specifier: 6.4.6
         version: 6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)
       vue-tsc:
         specifier: 2.2.12
-        version: 2.2.12(typescript@5.8.3)
+        version: 2.2.12(typescript@5.9.3)
       wxt:
         specifier: 0.21.5
-        version: 0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
+        version: 0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
 
 packages:
 
@@ -1302,8 +1302,8 @@ packages:
     resolution: {integrity: sha512-RAH822pAdBgcNMAfWnCBU3CFZcfZ/i1eZjwFU/dsLKumyuuP3niueg2UAukXYF0E2AAoc82ZSSf9J0WQBinzHA==}
     engines: {node: '>=12.20'}
 
-  typescript@5.8.3:
-    resolution: {integrity: sha512-p1diW6TqL9L07nNxvRMM7hMMw4c5XOo/1ibL4aAIGmSAt9slTE1Xgw5KWuof2uTOvCg9BY7ZRi+GaF+7sfgPeQ==}
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -1725,11 +1725,11 @@ snapshots:
       undici-types: 6.20.0
     optional: true
 
-  '@vitejs/plugin-vue@6.1.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.8.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
       vite: 6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)
-      vue: 3.5.47(typescript@5.8.3)
+      vue: 3.5.47(typescript@5.9.3)
 
   '@volar/language-core@2.4.15':
     dependencies:
@@ -1780,7 +1780,7 @@ snapshots:
 
   '@vue/devtools-api@6.6.4': {}
 
-  '@vue/language-core@2.2.12(typescript@5.8.3)':
+  '@vue/language-core@2.2.12(typescript@5.9.3)':
     dependencies:
       '@volar/language-core': 2.4.15
       '@vue/compiler-dom': 3.5.47
@@ -1791,7 +1791,7 @@ snapshots:
       muggle-string: 0.4.1
       path-browserify: 1.0.1
     optionalDependencies:
-      typescript: 5.8.3
+      typescript: 5.9.3
 
   '@vue/reactivity@3.5.47':
     dependencies:
@@ -1836,19 +1836,19 @@ snapshots:
     dependencies:
       '@types/har-format': 1.2.16
 
-  '@wxt-dev/i18n@0.2.9(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))':
+  '@wxt-dev/i18n@0.2.9(wxt@0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))':
     dependencies:
       '@wxt-dev/browser': 0.3.10
       chokidar: 5.0.0
       confbox: 0.2.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      wxt: 0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
+      wxt: 0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
 
-  '@wxt-dev/module-vue@1.0.3(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.8.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))':
+  '@wxt-dev/module-vue@1.0.3(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.9.3))(wxt@0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)))':
     dependencies:
-      '@vitejs/plugin-vue': 6.1.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.8.3))
-      wxt: 0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
+      '@vitejs/plugin-vue': 6.1.1(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))(vue@3.5.47(typescript@5.9.3))
+      wxt: 0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0))
     transitivePeerDependencies:
       - vite
       - vue
@@ -2261,9 +2261,9 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lucide-vue-next@0.523.0(vue@3.5.47(typescript@5.8.3)):
+  lucide-vue-next@0.523.0(vue@3.5.47(typescript@5.9.3)):
     dependencies:
-      vue: 3.5.47(typescript@5.8.3)
+      vue: 3.5.47(typescript@5.9.3)
 
   magic-string@0.30.21:
     dependencies:
@@ -2358,13 +2358,13 @@ snapshots:
 
   pify@2.3.0: {}
 
-  pinia@2.3.1(typescript@5.8.3)(vue@3.5.47(typescript@5.8.3)):
+  pinia@2.3.1(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)):
     dependencies:
       '@vue/devtools-api': 6.6.4
-      vue: 3.5.47(typescript@5.8.3)
-      vue-demi: 0.14.10(vue@3.5.47(typescript@5.8.3))
+      vue: 3.5.47(typescript@5.9.3)
+      vue-demi: 0.14.10(vue@3.5.47(typescript@5.9.3))
     optionalDependencies:
-      typescript: 5.8.3
+      typescript: 5.9.3
     transitivePeerDependencies:
       - '@vue/composition-api'
 
@@ -2595,7 +2595,7 @@ snapshots:
 
   type-fest@2.19.0: {}
 
-  typescript@5.8.3: {}
+  typescript@5.9.3: {}
 
   ufo@1.5.4: {}
 
@@ -2656,17 +2656,17 @@ snapshots:
 
   vscode-uri@3.1.0: {}
 
-  vue-demi@0.14.10(vue@3.5.47(typescript@5.8.3)):
+  vue-demi@0.14.10(vue@3.5.47(typescript@5.9.3)):
     dependencies:
-      vue: 3.5.47(typescript@5.8.3)
+      vue: 3.5.47(typescript@5.9.3)
 
-  vue-tsc@2.2.12(typescript@5.8.3):
+  vue-tsc@2.2.12(typescript@5.9.3):
     dependencies:
       '@volar/typescript': 2.4.15
-      '@vue/language-core': 2.2.12(typescript@5.8.3)
-      typescript: 5.8.3
+      '@vue/language-core': 2.2.12(typescript@5.9.3)
+      typescript: 5.9.3
 
-  vue@3.5.47(typescript@5.8.3):
+  vue@3.5.47(typescript@5.9.3):
     dependencies:
       '@vue/compiler-dom': 3.5.47
       '@vue/compiler-sfc': 3.5.47
@@ -2674,7 +2674,7 @@ snapshots:
       '@vue/server-renderer': 3.5.47
       '@vue/shared': 3.5.47
     optionalDependencies:
-      typescript: 5.8.3
+      typescript: 5.9.3
 
   webextension-polyfill@0.10.0: {}
 
@@ -2696,7 +2696,7 @@ snapshots:
       string-width: 5.1.2
       strip-ansi: 7.1.0
 
-  wxt@0.21.5(rollup@4.34.9)(typescript@5.8.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)):
+  wxt@0.21.5(rollup@4.34.9)(typescript@5.9.3)(vite@6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)):
     dependencies:
       '@1natsu/wait-element': 5.0.0
       '@aklinker1/rollup-plugin-visualizer': 5.12.0(rollup@4.34.9)
@@ -2728,7 +2728,7 @@ snapshots:
       unimport: 3.14.6(rollup@4.34.9)
       vite: 6.4.6(@types/node@22.13.8)(jiti@2.7.0)(yaml@2.7.0)
     optionalDependencies:
-      typescript: 5.8.3
+      typescript: 5.9.3
     transitivePeerDependencies:
       - canvas
       - rollup
