@@ -8,6 +8,10 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+.pnpm-store/
+coverage/
+test-results/
+playwright-report/
 dist
 stats.html
 stats-*.json

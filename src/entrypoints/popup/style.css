@@ -1,0 +1,272 @@
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #142334;
+  --muted: #57697b;
+  --surface: #f1f5f9;
+  --line: #e3e9ef;
+  --blue: #0969ae;
+  --tint: #f0f7fe;
+  --off: #8696a6;
+  --error: #a33126;
+  font:
+    14px/1.45 system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #171a20;
+  --ink: #f4f7fa;
+  --muted: #b9c6d2;
+  --surface: #292e36;
+  --line: #333a44;
+  --blue: #68beff;
+  --tint: #1b2d3d;
+  --off: #66717f;
+  --error: #ff9e97;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font: inherit;
+  width: 374px;
+  padding: 18px 20px 20px;
+}
+header,
+.row,
+.modes,
+.theme,
+.modes label > span,
+#share {
+  display: flex;
+  align-items: center;
+}
+header {
+  gap: 10px;
+  margin-bottom: 18px;
+}
+header img {
+  border-radius: 8px;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 17px;
+  letter-spacing: -0.4px;
+  font-weight: 700;
+}
+svg {
+  width: 17px;
+  height: 17px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+button,
+label,
+select,
+input[type="checkbox"] {
+  cursor: pointer;
+}
+button,
+select,
+fieldset {
+  border: 0;
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+.theme {
+  margin-inline-start: auto;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.theme svg {
+  width: 16px;
+}
+.theme:hover {
+  color: var(--ink);
+}
+.preview {
+  border-radius: 12px;
+  background: var(--tint);
+  padding: 14px 16px;
+  margin-bottom: 4px;
+}
+h2 {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+#text {
+  margin-top: 7px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  max-height: 4.35em;
+  overflow: auto;
+}
+#url {
+  margin-top: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  color: var(--blue);
+}
+#url:empty,
+#text:empty,
+#error:empty {
+  display: none;
+}
+fieldset {
+  min-width: 0;
+}
+.row {
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 550;
+  min-height: 24px;
+}
+fieldset > div {
+  padding: 15px 0;
+}
+.group {
+  border-top: 1px solid var(--line);
+}
+.modes {
+  gap: 2px;
+  padding: 3px;
+  border-radius: 9px;
+  background: var(--surface);
+}
+.modes label > span {
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  min-width: 86px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  color: var(--muted);
+}
+.modes svg {
+  width: 15px;
+  height: 15px;
+}
+.modes input:checked + span {
+  background: var(--paper);
+  color: var(--blue);
+  box-shadow: 0 1px 3px #0a2c5026;
+  font-weight: 650;
+}
+.modes label:hover > span {
+  color: var(--blue);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+input[type="checkbox"] {
+  margin: 0;
+  border-radius: 20px;
+  appearance: none;
+  width: 36px;
+  height: 21px;
+  padding: 3px;
+  background: var(--off);
+}
+input[type="checkbox"]::before {
+  display: block;
+  content: "";
+  width: 15px;
+  height: 15px;
+  background: white;
+  border-radius: 50%;
+}
+input[type="checkbox"]:checked {
+  background: #087cce;
+}
+input[type="checkbox"]:checked::before {
+  transform: translateX(15px);
+}
+#prefix {
+  width: 100%;
+  color: var(--ink);
+  background: var(--paper);
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-top: 10px;
+}
+:focus-visible,
+.modes input:focus-visible + span {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+#access {
+  font-size: 12px;
+  margin-top: 8px;
+  color: var(--muted);
+}
+#allow {
+  margin-inline-start: 4px;
+  color: var(--blue);
+  text-decoration: underline;
+}
+#error {
+  color: var(--error);
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+#share {
+  margin-top: 4px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  width: 100%;
+  min-height: 44px;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 650;
+}
+#share:hover:enabled {
+  opacity: 0.88;
+}
+#share:active:enabled {
+  opacity: 0.76;
+}
+:disabled {
+  cursor: default;
+}
+button:disabled,
+input:disabled {
+  opacity: 0.5;
+}
+@media (prefers-reduced-motion: no-preference) {
+  input[type="checkbox"]::before {
+    transition: transform 0.15s ease;
+  }
+}
