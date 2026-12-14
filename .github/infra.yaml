@@ -8,14 +8,13 @@ reconcile:
   rulesets: authoritative
   branch_protection: authoritative
 spec:
-  description: The browser extension that allows to tweet the current page.
+  description: Share the current page's title and URL on X.
   visibility: public
   archived: false
   topics:
     - chrome-extension
     - browser-extension
-    - typescipt
-    - vue
+    - typescript
   labels:
     - name: bug
       description: Something isn't working
