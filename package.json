@@ -1,42 +1,36 @@
 {
   "name": "tweet-this-page",
-  "description": "",
-  "private": true,
   "version": "2.0.1",
+  "private": true,
+  "description": "Share the current page's title and URL on X.",
   "type": "module",
   "scripts": {
+    "postinstall": "wxt prepare",
     "dev": "wxt",
     "dev:firefox": "wxt -b firefox",
     "build": "wxt build",
     "build:firefox": "wxt build -b firefox",
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
-    "compile": "tsc --noEmit",
-    "postinstall": "wxt prepare",
-    "lint": "biome lint ./src",
-    "lint:fix": "biome lint --fix ./src",
-    "format": "biome format ./src",
-    "format:fix": "biome format --fix ./src"
-  },
-  "dependencies": {
-    "@webext-core/messaging": "^2.0.2",
-    "@wxt-dev/i18n": "^0.2.2",
-    "lucide-vue-next": "^0.523.0",
-    "pinia": "^2.2.4",
-    "vue": "^3.5.12"
+    "lint": "oxlint --type-aware --deny-warnings",
+    "lint:fix": "oxlint --type-aware --fix",
+    "fmt": "oxfmt --check",
+    "fmt:fix": "oxfmt",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:browser": "playwright test"
   },
   "devDependencies": {
-    "@biomejs/biome": "1.9.4",
-    "@types/chrome": "0.3.10",
-    "@wxt-dev/module-vue": "1.0.3",
-    "autoprefixer": "10.7.1",
-    "daisyui": "4.12.24",
-    "postcss": "8.5.34",
-    "tailwindcss": "3.4.19",
-    "typescript": "5.9.3",
-    "vite": "6.4.6",
-    "vue-tsc": "2.2.12",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.5",
+    "@wxt-dev/i18n": "0.2.9",
+    "happy-dom": "21.0.4",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2",
     "wxt": "0.21.5"
   },
-  "packageManager": "pnpm@10.12.3"
+  "packageManager": "pnpm@10.34.10"
 }

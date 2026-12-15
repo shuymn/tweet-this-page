@@ -1,18 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    "config:best-practices",
-    ":timezone(Asia/Tokyo)"
-  ],
-  "schedule": [
-    "every weekend"
-  ],
+  "extends": ["config:recommended", "config:best-practices", ":timezone(Asia/Tokyo)"],
+  "schedule": ["every weekend"],
   "prHourlyLimit": 0,
   "prConcurrentLimit": 5,
-  "labels": [
-    "dependencies"
-  ],
+  "labels": ["dependencies"],
   "major": {
     "minimumReleaseAge": "5 days"
   },
@@ -28,47 +20,19 @@
   },
   "packageRules": [
     {
-      "matchDepTypes": [
-        "devDependencies"
-      ],
-      "matchUpdateTypes": [
-        "digest",
-        "minor"
-      ],
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["digest", "minor"],
       "automerge": true
     },
     {
-      "matchUpdateTypes": [
-        "patch"
-      ],
+      "matchUpdateTypes": ["patch"],
       "automerge": true
     },
     {
-      "matchManagers": [
-        "github-actions"
-      ],
-      "matchUpdateTypes": [
-        "digest",
-        "pin",
-        "pinDigest",
-        "minor",
-        "patch"
-      ],
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["digest", "pin", "pinDigest", "minor", "patch"],
       "automerge": true
-    },
-    {
-      "description": "daisyui 5 requires tailwindcss 4, so both majors must be migrated together by hand",
-      "matchPackageNames": [
-        "tailwindcss",
-        "daisyui"
-      ],
-      "matchUpdateTypes": [
-        "major"
-      ],
-      "enabled": false
     }
   ],
-  "postUpdateOptions": [
-    "pnpmDedupe"
-  ]
+  "postUpdateOptions": ["pnpmDedupe"]
 }

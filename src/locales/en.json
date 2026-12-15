@@ -1,50 +1,23 @@
 {
-  "extName": {
-    "message": "Tweet This Page",
-    "description": "Name of the extension."
-  },
-  "extDescription": {
-    "message": "Browser Extension that tweets the current page URL and title.",
-    "description": "Description of the extension."
-  },
-  "menuItemTweetThisPage": {
-    "message": "Tweet This Page",
-    "description": "Title of the context menu."
-  },
-  "optionTitle": {
-    "message": "Settings",
-    "description": "Title of the popup page(for settings)"
-  },
-  "optionItemMode": {
-    "message": "Mode",
-    "description": "Title of the mode option"
-  },
-  "optionDescriptionMode": {
-    "message": "Select how to open the tweet page.",
-    "description": "Description of the mode option"
-  },
-  "optionLabelMode": {
-    "message": "Open Style",
-    "description": "Label of the mode"
-  },
-  "optionLabelEnableAutoClose": {
-    "message": "Close the tab after tweeting",
-    "description": "Label of auto close option"
-  },
-  "optionItemPrefix": {
-    "message": "Prefix",
-    "description": "Title of the prefix option"
-  },
-  "optionDescriptionPrefix": {
-    "message": "Set the wording to be placed at the beginning of the tweet.",
-    "description": "Description of the perfix option"
-  },
-  "optionLabelEnablePrefix": {
-    "message": "Enable",
-    "description": "Label of the prefix option"
-  },
-  "optionLabelPrefixWord": {
-    "message": "Prefix",
-    "description": "Label of the prefix word"
-  }
+  "extName": "Tweet This Page",
+  "extDescription": "Share the current page’s title and URL on X. Optionally close the composer after posting.",
+  "sharePage": "Share this page on X",
+  "preview": "Post preview",
+  "theme": "Appearance",
+  "system": "System",
+  "light": "Light",
+  "dark": "Dark",
+  "mode": "Open in",
+  "tab": "New tab",
+  "window": "Window",
+  "prefix": "Prefix",
+  "autoClose": "Close after posting",
+  "accessNeeded": "Allow access to x.com to resume auto-close.",
+  "allow": "Allow",
+  "denied": "Auto-close needs access to x.com. You can still share without it.",
+  "unsupported": "Open an HTTP or HTTPS page to share it.",
+  "open": "Open composer on X",
+  "shareError": "Couldn’t open X. Check the page and try again.",
+  "readError": "Couldn’t load settings. Reopen the extension to try again.",
+  "saveError": "Couldn’t save settings. Try again."
 }

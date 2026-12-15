@@ -1,15 +1,91 @@
 <!doctype html>
-<html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tweet This Page</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <img src="/icon-48.png" width="30" height="30" alt="" />
+      <h1>Tweet This Page</h1>
+      <label class="theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5" />
+          <path d="M12 3.5a8.5 8.5 0 0 0 0 17Z" fill="currentColor" />
+        </svg>
+        <span class="sr-only" data-msg="theme"></span>
+        <select id="theme" disabled>
+          <option value="system" data-msg="system"></option>
+          <option value="light" data-msg="light"></option>
+          <option value="dark" data-msg="dark"></option>
+        </select>
+      </label>
+    </header>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="manifest.type" content="browser_action" />
-</head>
+    <section class="preview">
+      <h2 data-msg="preview"></h2>
+      <p id="text" dir="auto"></p>
+      <p id="url" dir="ltr"></p>
+    </section>
 
-<body>
-  <div id="app"></div>
-  <script type="module" src="./main.ts"></script>
-</body>
-
+    <fieldset id="settings" disabled>
+      <div class="row">
+        <span id="mode-label" data-msg="mode"></span>
+        <div class="modes" role="radiogroup" aria-labelledby="mode-label">
+          <label>
+            <input type="radio" class="sr-only" name="mode" value="tab" />
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M3 9h18M10 4v5" />
+              </svg>
+              <span data-msg="tab"></span>
+            </span>
+          </label>
+          <label>
+            <input type="radio" class="sr-only" name="mode" value="window" />
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="7" y="3" width="14" height="14" rx="2" />
+                <path d="M3 7v12a2 2 0 0 0 2 2h12M7 8h14" />
+              </svg>
+              <span data-msg="window"></span>
+            </span>
+          </label>
+        </div>
+      </div>
+      <div class="group">
+        <label class="row">
+          <span id="prefix-label" data-msg="prefix"></span>
+          <input type="checkbox" role="switch" id="prefix-enabled" />
+        </label>
+        <input
+          type="text"
+          id="prefix"
+          dir="auto"
+          aria-labelledby="prefix-label"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+      <div class="group">
+        <label class="row">
+          <span data-msg="autoClose"></span>
+          <input type="checkbox" role="switch" id="auto-close" />
+        </label>
+        <div id="access" hidden>
+          <span data-msg="accessNeeded"></span>
+          <button type="button" id="allow" data-msg="allow"></button>
+        </div>
+      </div>
+    </fieldset>
+    <p id="error" role="alert"></p>
+    <button id="share" type="button" disabled>
+      <span data-msg="open"></span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12" /></svg>
+    </button>
+    <script type="module" src="./main.ts"></script>
+  </body>
 </html>
