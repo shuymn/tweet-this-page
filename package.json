@@ -21,7 +21,7 @@
     "test:browser": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/node": "24.19.5",
     "@wxt-dev/i18n": "0.2.9",
     "happy-dom": "21.0.4",
