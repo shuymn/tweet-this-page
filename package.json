@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",
-    "@types/node": "24.19.5",
+    "@types/node": "26.6.12",
     "@wxt-dev/i18n": "0.2.9",
     "happy-dom": "21.0.4",
     "oxfmt": "0.84.0",
