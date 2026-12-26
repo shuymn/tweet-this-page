@@ -26,7 +26,7 @@
     "@wxt-dev/i18n": "0.2.9",
     "happy-dom": "21.0.4",
     "oxfmt": "0.84.0",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
